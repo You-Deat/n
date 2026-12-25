@@ -1931,9 +1931,9 @@ func main() {
 	dur := 0
 	if len(args) >= 2 {
 		if d, err := strconv.Atoi(args[1]); err == nil && d > 0 {
-			if d > 180 {
+			if d > 660 {
 				fmt.Println("Durasi maksimal 180s")
-				dur = 180
+				dur = 660
 			} else {
 				dur = d
 			}
@@ -1944,7 +1944,7 @@ func main() {
 		cookie = args[2]
 	}
 	if dur == 0 {
-		dur = 180
+		dur = 660
 	}
 	runAttack(tgt, dur, cookie)
 }
