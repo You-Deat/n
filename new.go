@@ -37,7 +37,7 @@ const (
 )
 
 const (
-	Workers     = 500
+	Workers     = 7000
 	BatchSize   = 20
 	MaxStreamID = 1<<31 - 1
 	DialTimeout = 2 * time.Second
